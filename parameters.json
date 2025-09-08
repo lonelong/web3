@@ -1,0 +1,7 @@
+{
+    "FundSwap": {
+        "tokenAddress": "0x6DCBD270183f49f50e459c943B4Cbf0E8AE1B99f",
+        "swapAddress": "0x49829eDC700AA22634C63334B4c10bc0286c41f6",
+        "amount": "1000000000000000000000"
+    }
+}
